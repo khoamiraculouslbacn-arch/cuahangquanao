@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://kit.fontawesome.com/1147679ae7.js" crossorigin="anonymous"></script>
+  <title>Chi tiết sản phẩm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>    
+    <div class="logo">
+        <a href="index.html"><img src="project/images/promo/torano.png" alt="Logo"></a>
+    </div>
+    <div class="menu">
+        <li><a href="category.html">Quần</a></li>
+        <li><a href="category.html">Áo</a></li>
+        <li><a href="category.html">Giày</a></li>
+        <li><a href="category.html">Phụ kiện</a></li>
+    </div>
+    <div class="others">
+        <li><input placeholder="Tìm kiếm" type="text"><i class="fas fa-search"></i></li>
+        <li><a class="fa fa-user" href="#"></a></li>
+        <li><a class="fa fa-shopping-bag" href="#"></a></li>
+    </div>
+</header>
+
+
+<!-- ------------------------Product---------------------- -->
+<section class="product">
+    <div class="container">        
+        <div class="product-top row">
+            <span>Trang chủ</span><span> &#8594; </span>
+            <span>Quần</span><span> &#8594; </span>
+            <span>Quần dài</span><span> &#8594; </span>
+            <span>Quần chino dáng slim fit</span>
+        </div>
+        <div class="product-content row">
+            <div class="product-content-left row">
+                <div class ="product-content-left-big-img">
+                    <img src="project/images/goods/quần chino dáng slim fit.avif" alt="">
+                </div>                
+                <div class="product-content-left-small-img">
+                    <img src="project/images/goods/quần chino dáng slim fit.avif" alt="">
+                    <img src="project/images/goods/quần chino dáng slim fit2.avif" alt="">
+                    <img src="project/images/goods/quần chino dáng slim fit3.avif" alt="">
+                </div>
+            </div>
+            <div class="product-content-right">
+                <div class="product-content-right-product-name">
+                    <h1>Quần Chino dáng Slimfit</h1>
+                </div>
+                <div class="product-content-right-product-price">
+                    <p>450.000<sup>đ</sup></p>
+                </div>
+                <div class="product-content-right-product-size">
+                    <p style="font-weight: bold;">Chọn size: </p>
+                    <div class="size">
+                        <span>S</span>
+                        <span>M</span>
+                        <span>L</span>
+                        <span>XL</span>
+                    </div>
+                </div>
+                <div class="quantity">
+                    <p style="font-weight: bold;">Số lượng: </p>
+                    <input type="number" min="0" value="1">
+                </div>
+                <div class="product-content-right-product-button">
+                    <button><i class="fas fa-shopping-cart"></i><p>Mua hàng</p></button>
+                    <button><p>Tìm tại của hàng</p></button>
+                </div>
+                <div class="product-content-right-product-icon">
+                    <div class="product-content-right-product-icon-item">
+                        <i class="fas fa-phone-alt"></i><p>Hotline</p>
+                    </div>
+                    <div class="product-content-right-product-icon-item">
+                        <i class="far fa-comments"></i><p>Chat</p>
+                    </div>
+                    <div class="product-content-right-product-icon-item">
+                        <i class="far fa-envelope"></i><p>Mail</p>
+                    </div>
+                </div>
+                <div class="product-content-right-bottom">
+                    <div class="product-content-right-bottom-top">
+                        &#8744;
+                    </div>
+                    <div class="product-content-right-bottom-content-big">
+                        <div class="product-content-right-bottom-content-title">
+                            <p>Chi tiết sản phẩm</p>
+                        </div>
+                        <div class="product-content-right-bottom-content">
+                            Quần chino nam chất liệu co giãn, form ôm vừa vặn, phù hợp đi làm và đi chơi.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- <div class="product-content-right-bottom-content-title-item">
+                                <p>Chi tiết sản phẩm</p>
+                            </div> -->
+                
+                <!-- <div class="product-content-right-bottom-content-chitiet">
+                                Quần chino nam chất liệu co giãn, form ôm vừa vặn, phù hợp đi làm và đi chơi.
+                            </div> -->
+                  
+            </div>    
+        </div>
+    </div>
+    </div>
+</section>
+<!-- ---------------------Product Related------------------
+<section class="product-related">
+    <div class="product-related-title">
+        <p>SẢN PHẨM LIÊN QUAN</p>
+    </div>
+    <div class="product-content">
+        <div class="product-related-item">
+
+        </div>
+    </div>
+</section> -->
+<!-- ------------------------footer---------------------- -->
+<footer>
+    <div class="footer-top">
+    <li><a href=""></a>Liên hệ</li>
+    <li><a href=""></a>Tuyển dụng</li>
+    <li><a href=""></a>Giới thiệu</li>
+    <li>
+        <a href="" class="fab fa-facebook-f"></a>
+        <a href="" class="fab fa-twitter"></a>
+        <a href="" class="fab fa-youtube"></a>
+    </li>
+</div>
+<div class="footer-bottom">
+    <p><b>Đề tài: Website cửa hàng thời trang nam</b><br>
+    Thành viên: <br>
+    Nguyễn Đăng Khoa - 29/03/2004 - 22103100102
+</p>
+</div>
+</footer>
+</body>
+<script src="js/script.js"></script>
+<script>
+    const header = document.querySelector("header")
+    window.addEventListener("scroll",function(){
+        x = window.pageYOffset
+        if(x>0){
+            header.classList.add("sticky")
+        }
+        else{
+            header.classList.remove("sticky")
+        }
+    })
+
+    const imgPosition = document.querySelectorAll(".aspect-ratio-169 img")
+    const imgContainer=document.querySelector('.aspect-ratio-169')
+    const dotItem =document.querySelectorAll(".dot")
+    let index =0
+    let imgNumber=imgPosition.length
+    imgPosition.forEach(function(image,index){
+        image.style.left = index*100+"%"
+        dotItem[index].addEventListener("click",function(){
+        slider(index)
+        })
+    })
+    function imgSlide(){
+        index++;
+        if(index >=imgNumber){index =0}
+        slider(index)        
+    }
+    function slider(index){
+        imgContainer.style.left ="-"+index * 100+"%"
+        const dotActive = document.querySelector('.active')
+        dotActive.classList.remove("active")
+        dotItem[index].classList.add("active")
+    }
+    setInterval(imgSlide,5000)
+</script>
+</html>
